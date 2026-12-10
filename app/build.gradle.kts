@@ -51,6 +51,8 @@ dependencies {
     implementation("com.google.android.gms:play-services-location:21.3.0")
     implementation("androidx.core:core-ktx:1.13.1")
     implementation("androidx.activity:activity-ktx:1.9.3")
+    // Les bibliothèques Google tirent une ancienne version de Fragment : on force une version compatible.
+    implementation("androidx.fragment:fragment-ktx:1.8.5")
     implementation("androidx.browser:browser:1.8.0")
     implementation("androidx.webkit:webkit:1.12.1")
 }
