@@ -18,7 +18,7 @@ Secrets à créer dans **Settings > Secrets and variables > Actions** :
 
 | Secret | Contenu |
 |---|---|
-| `GOOGLE_SERVICES_JSON` | contenu du fichier `google-services.json` de Firebase (appli Android `app.roulibre.driver`) |
+| `GOOGLE_SERVICES_JSON` | facultatif : remplace `app/google-services.json` (projet Firebase roulibre-4c668) |
 | `KEYSTORE_BASE64` | clé de signature, encodée en base64 |
 | `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD` | mots de passe et alias de la clé |
 

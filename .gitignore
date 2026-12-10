@@ -3,7 +3,6 @@ build/
 local.properties
 *.iml
 .idea/
-app/google-services.json
 app/src/main/res/raw/roulibre_ring.wav
 *.jks
 *.keystore

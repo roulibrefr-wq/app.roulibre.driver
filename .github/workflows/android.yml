@@ -24,22 +24,14 @@ jobs:
       - name: Sonnerie Roulibre
         run: python3 gen_ring.py
 
-      - name: Fichier Firebase (secret GOOGLE_SERVICES_JSON)
+      - name: Fichier Firebase
         env:
           GOOGLE_SERVICES_JSON: ${{ secrets.GOOGLE_SERVICES_JSON }}
         run: |
-          if [ -z "$GOOGLE_SERVICES_JSON" ]; then
-            # Fichier factice : l'appli compile, mais la sonnerie appli fermée ne marchera pas.
-            echo "::warning::Secret GOOGLE_SERVICES_JSON manquant : APK d'essai SANS sonnerie appli fermée (voir LISEZMOI.md)"
-            cat > app/google-services.json <<'JSON'
-          {"project_info":{"project_number":"000000000000","project_id":"roulibre-factice","storage_bucket":"roulibre-factice.appspot.com"},
-           "client":[{"client_info":{"mobilesdk_app_id":"1:000000000000:android:0000000000000000","android_client_info":{"package_name":"app.roulibre.driver"}},
-           "oauth_client":[],"api_key":[{"current_key":"AIzaSyFACTICE000000000000000000000000000"}],
-           "services":{"appinvite_service":{"other_platform_oauth_client":[]}}}],"configuration_version":"1"}
-          JSON
-          else
-            echo "$GOOGLE_SERVICES_JSON" > app/google-services.json
-          fi
+          # Le fichier app/google-services.json (projet Firebase roulibre-4c668) est dans le dépôt :
+          # ce n'est pas un secret, il est inclus dans toute appli Android. Un secret peut le remplacer.
+          if [ -n "$GOOGLE_SERVICES_JSON" ]; then echo "$GOOGLE_SERVICES_JSON" > app/google-services.json; fi
+          test -f app/google-services.json
 
       - name: Clé de signature (secret KEYSTORE_BASE64)
         env:

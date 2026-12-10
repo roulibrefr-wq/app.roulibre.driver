@@ -1,0 +1,19 @@
+{
+  "project_info": {
+    "project_number": "1070420342465",
+    "project_id": "roulibre-4c668",
+    "storage_bucket": "roulibre-4c668.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1070420342465:android:155073f1d4d99e275f0640",
+        "android_client_info": { "package_name": "app.roulibre.driver" }
+      },
+      "oauth_client": [],
+      "api_key": [{ "current_key": "AIzaSyBh97G2wxH1WgUQuXVhWD6gUlBUJnLwTzY" }],
+      "services": { "appinvite_service": { "other_platform_oauth_client": [] } }
+    }
+  ],
+  "configuration_version": "1"
+}
