@@ -120,6 +120,9 @@ class MainActivity : ComponentActivity() {
             mediaPlaybackRequiresUserGesture = false // la sonnerie du site doit pouvoir jouer
             cacheMode = WebSettings.LOAD_DEFAULT
             mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
+            // Grande taille de police Android : on la suit, mais plafonnée à 115 % pour que les écrans restent lisibles
+            // sans mots coupés ni boutons qui débordent.
+            textZoom = (resources.configuration.fontScale * 100).toInt().coerceIn(85, 115)
             allowFileAccess = false
             allowContentAccess = true
             userAgentString = "$userAgentString RoulibreDriverApp/${packageManager.getPackageInfo(packageName, 0).versionName}"
