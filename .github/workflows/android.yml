@@ -20,8 +20,7 @@ jobs:
         with:
           gradle-version: "8.14.3"
 
-      - uses: android-actions/setup-android@v3
-
+      # Le SDK Android est déjà installé sur les machines GitHub (ANDROID_HOME).
       - name: Sonnerie Roulibre
         run: python3 gen_ring.py
 
