@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Roulibre Chauffeur</string>
+    <string name="channel_rides">Demandes de course</string>
+    <string name="channel_rides_desc">Sonnerie continue pendant le temps de réponse à une demande de course.</string>
+    <string name="channel_service">En service</string>
+    <string name="channel_service_desc">Indique que votre position est partagée pour recevoir des courses.</string>
+    <string name="service_title">Vous êtes en service</string>
+    <string name="service_text">Votre position est partagée pour recevoir des courses.</string>
+    <string name="service_expired">Rouvrez l’appli pour rester visible des clients.</string>
+    <string name="open">Ouvrir</string>
+    <string name="see_ride">Voir la course</string>
+    <string name="ignore">Ignorer</string>
+    <string name="offline_title">Pas de connexion</string>
+    <string name="offline_text">Vérifiez votre connexion internet puis réessayez.</string>
+    <string name="retry">Réessayer</string>
+</resources>
